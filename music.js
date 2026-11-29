@@ -1,6 +1,6 @@
 (() => {
   const audio = document.createElement('audio');
-  audio.src = 'assets/wedding-music.mp3?v=39';
+  audio.src = 'assets/wedding-music.mp3?v=40';
   audio.preload = 'metadata';
   audio.volume = 0.7;
   audio.loop = true;
