@@ -8,9 +8,11 @@
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'music-toggle';
-  button.textContent = '♪ Taylor Swift - Lover ♪';
+  button.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path></path></svg><span>Taylor Swift - Lover</span>';
+  const icon = button.querySelector('path');
   const update = () => {
     const playing = !audio.paused && !audio.ended;
+    icon.setAttribute('d', playing ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 3v18l15-9Z');
     button.setAttribute('aria-label', playing ? '음악 일시정지' : '음악 재생');
     button.title = playing ? '음악 일시정지' : '음악 재생';
     button.setAttribute('aria-pressed', String(playing));
