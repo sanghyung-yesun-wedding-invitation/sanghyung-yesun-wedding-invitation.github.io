@@ -2,6 +2,7 @@
   const audio = document.createElement('audio');
   audio.src = 'assets/wedding-music.mp3';
   audio.preload = 'metadata';
+  audio.volume = 0.7;
   audio.id = 'wedding-music';
   const button = document.createElement('button');
   button.type = 'button';
